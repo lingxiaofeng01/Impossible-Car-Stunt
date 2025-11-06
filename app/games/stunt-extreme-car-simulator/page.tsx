@@ -29,7 +29,7 @@ export default function StuntExtremeCarSimulatorPage() {
 
   useEffect(() => {
     // Set document title and meta tags
-    document.title = 'Stunt Extreme Car Simulator - Play Free Online Stunt Car Game | Impossible Car Stunt';
+    document.title = 'Stunt Extreme Car Simulator - Play Free Online Stunt Car Game';
 
     // Update or create meta tags
     const updateMetaTag = (name: string, content: string, isProperty = false) => {
@@ -50,6 +50,12 @@ export default function StuntExtremeCarSimulatorPage() {
     updateMetaTag('og:type', 'website', true);
     updateMetaTag('og:url', 'https://www.impossiblecarstunt.net/games/stunt-extreme-car-simulator', true);
     updateMetaTag('og:image', 'https://www.impossiblecarstunt.net/stunt-extreme-car-simulator.jpeg', true);
+
+    // Twitter Card tags
+    updateMetaTag('twitter:card', 'summary_large_image');
+    updateMetaTag('twitter:title', 'Stunt Extreme Car Simulator - Free Online Stunt Car Game');
+    updateMetaTag('twitter:description', 'Master extreme car stunts with 45+ missions and 15 sports cars. Play free in your browser!');
+    updateMetaTag('twitter:image', 'https://www.impossiblecarstunt.net/stunt-extreme-car-simulator.jpeg');
 
     // Update canonical link
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;

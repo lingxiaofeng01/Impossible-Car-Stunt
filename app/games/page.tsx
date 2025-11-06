@@ -17,6 +17,45 @@ export default function AllGamesPage() {
     if (savedTheme === 'light') {
       setIsDarkMode(false);
     }
+
+    // Set SEO meta tags for All Games page
+    document.title = 'Free Online Car Stunt Racing Games - Play Instantly in Browser';
+
+    const updateMetaTag = (name: string, content: string, isProperty = false) => {
+      const attribute = isProperty ? 'property' : 'name';
+      let meta = document.querySelector(`meta[${attribute}="${name}"]`) as HTMLMetaElement;
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attribute, name);
+        document.head.appendChild(meta);
+      }
+      meta.content = content;
+    };
+
+    updateMetaTag('description', 'Discover our complete collection of free online car stunt racing games! Play impossible tracks, mega ramp stunts, 3D racing simulators and more. All games are free, no download required, instant play in your browser with HD graphics.');
+    updateMetaTag('keywords', 'free car games, online racing games, stunt games, impossible tracks, mega ramp games, 3D racing, car simulator, browser games, free online games, instant play games, no download games');
+
+    // Open Graph tags
+    updateMetaTag('og:title', 'Free Online Car Stunt Racing Games - Play Instantly', true);
+    updateMetaTag('og:description', 'Explore our complete collection of thrilling car stunt racing games. Play free instantly in your browser - no download required!', true);
+    updateMetaTag('og:type', 'website', true);
+    updateMetaTag('og:url', 'https://www.impossiblecarstunt.net/games', true);
+    updateMetaTag('og:image', 'https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg', true);
+
+    // Twitter Card tags
+    updateMetaTag('twitter:card', 'summary_large_image');
+    updateMetaTag('twitter:title', 'Free Online Car Stunt Racing Games - Play Instantly');
+    updateMetaTag('twitter:description', 'Explore our complete collection of thrilling car stunt racing games. Play free instantly in your browser!');
+    updateMetaTag('twitter:image', 'https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg');
+
+    // Canonical URL
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = 'https://www.impossiblecarstunt.net/games';
   }, []);
 
   const toggleTheme = () => {

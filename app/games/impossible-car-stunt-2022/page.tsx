@@ -22,8 +22,8 @@ export default function ImpossibleCarStunt2022Page() {
     }
     
     // Set document title and meta tags for SEO
-    document.title = 'Impossible Car Stunt 2022 - Play Free Online Racing Game | Impossible Car Stunt';
-    
+    document.title = 'Impossible Car Stunt 2022 - Play Free Online Racing Game';
+
     const updateMetaTag = (name: string, content: string, isProperty = false) => {
       const attribute = isProperty ? 'property' : 'name';
       let meta = document.querySelector(`meta[${attribute}="${name}"]`) as HTMLMetaElement;
@@ -37,20 +37,20 @@ export default function ImpossibleCarStunt2022Page() {
 
     updateMetaTag('description', 'Play Impossible Car Stunt 2022 online free! Welcome to the world of real impossible tracks car racing games. Enjoy the real impossible track race on the endless extreme impossible tracks in the sky highs. Experience ultimate racing thrills now!');
     updateMetaTag('keywords', 'impossible car stunt 2022, impossible tracks, car racing games, stunt car game, extreme racing game, sky high tracks, free racing game, online stunt game, impossible car stunt game, mega ramps');
-    
+
     // Open Graph tags
     updateMetaTag('og:title', 'Impossible Car Stunt 2022 - Free Online Racing Game', true);
     updateMetaTag('og:description', 'Play Impossible Car Stunt 2022 online free! Race on impossible tracks suspended in the sky. Experience extreme racing thrills!', true);
     updateMetaTag('og:type', 'website', true);
     updateMetaTag('og:url', 'https://www.impossiblecarstunt.net/games/impossible-car-stunt-2022', true);
     updateMetaTag('og:image', 'https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg', true);
-    
+
     // Twitter Card tags
     updateMetaTag('twitter:card', 'summary_large_image');
     updateMetaTag('twitter:title', 'Impossible Car Stunt 2022 - Free Online Racing Game');
     updateMetaTag('twitter:description', 'Play Impossible Car Stunt 2022 online free! Race on impossible tracks in the sky.');
     updateMetaTag('twitter:image', 'https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg');
-    
+
     // Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
     if (!canonical) {

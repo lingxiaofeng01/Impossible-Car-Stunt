@@ -23,7 +23,7 @@ export default function CrazyStunts3DPage() {
     }
 
     // Set document title and meta tags for SEO
-    document.title = 'Crazy Stunts 3D - Play Free Online 3D Stunt Racing Game | Impossible Car Stunt';
+    document.title = 'Crazy Stunts 3D - Play Free Online 3D Stunt Racing Game';
 
     const updateMetaTag = (name: string, content: string, isProperty = false) => {
       const attribute = isProperty ? 'property' : 'name';

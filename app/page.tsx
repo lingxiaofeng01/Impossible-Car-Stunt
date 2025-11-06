@@ -17,6 +17,15 @@ export default function HomePage() {
     if (savedTheme === 'light') {
       setIsDarkMode(false);
     }
+
+    // Set canonical URL for homepage
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = 'https://www.impossiblecarstunt.net';
   }, []);
 
   const toggleTheme = () => {
@@ -40,10 +49,7 @@ export default function HomePage() {
   ];
 
   return (
-    <>
-      <link rel="canonical" href="https://www.impossiblecarstunt.net" />
-
-      <div className={`min-h-screen transition-colors duration-300 ${
+    <div className={`min-h-screen transition-colors duration-300 ${
         isDarkMode
           ? 'bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900'
           : 'bg-gradient-to-b from-slate-50 via-white to-slate-100'
@@ -711,6 +717,5 @@ export default function HomePage() {
           </div>
         </footer>
       </div>
-    </>
   );
 }

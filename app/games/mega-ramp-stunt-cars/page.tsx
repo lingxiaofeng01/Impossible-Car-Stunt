@@ -23,7 +23,7 @@ export default function MegaRampStuntCarsPage() {
     }
 
     // Set document title and meta tags for SEO
-    document.title = 'Mega Ramp Stunt Cars - Play Free Online Mega Ramp Racing Game | Impossible Car Stunt';
+    document.title = 'Mega Ramp Stunt Cars - Play Free Online Mega Ramp Racing Game';
 
     const updateMetaTag = (name: string, content: string, isProperty = false) => {
       const attribute = isProperty ? 'property' : 'name';
