@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ea580c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#db2777;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="carGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="256" fill="url(#bgGradient)"/>
+  
+  <!-- Racing Track/Ramp -->
+  <path d="M 100 350 Q 256 250 412 350" stroke="#ffffff" stroke-width="8" fill="none" opacity="0.3"/>
+  <path d="M 100 350 Q 256 250 412 350" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.6"/>
+  
+  <!-- Car Body -->
+  <g transform="translate(256, 200)">
+    <!-- Main car shape -->
+    <ellipse cx="0" cy="0" rx="80" ry="35" fill="url(#carGradient)" opacity="0.9"/>
+    
+    <!-- Car top -->
+    <path d="M -40 -10 L -20 -25 L 30 -25 L 50 -10 Z" fill="url(#carGradient)" opacity="0.95"/>
+    
+    <!-- Windows -->
+    <path d="M -35 -10 L -22 -20 L 0 -20 L 0 -10 Z" fill="#60a5fa" opacity="0.7"/>
+    <path d="M 5 -10 L 5 -20 L 28 -20 L 45 -10 Z" fill="#60a5fa" opacity="0.7"/>
+    
+    <!-- Wheels -->
+    <circle cx="-45" cy="25" r="18" fill="#1e293b"/>
+    <circle cx="-45" cy="25" r="12" fill="#475569"/>
+    <circle cx="45" cy="25" r="18" fill="#1e293b"/>
+    <circle cx="45" cy="25" r="12" fill="#475569"/>
+    
+    <!-- Wheel details -->
+    <circle cx="-45" cy="25" r="6" fill="#94a3b8"/>
+    <circle cx="45" cy="25" r="6" fill="#94a3b8"/>
+    
+    <!-- Headlights -->
+    <ellipse cx="70" cy="0" rx="8" ry="6" fill="#fbbf24" opacity="0.9"/>
+    <ellipse cx="-70" cy="0" rx="8" ry="6" fill="#fbbf24" opacity="0.9"/>
+    
+    <!-- Speed lines -->
+    <line x1="-100" y1="-15" x2="-120" y2="-15" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+    <line x1="-95" y1="0" x2="-125" y2="0" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+    <line x1="-100" y1="15" x2="-120" y2="15" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+  </g>
+  
+  <!-- Stunt stars/sparkles -->
+  <g opacity="0.8">
+    <path d="M 150 150 L 155 160 L 165 165 L 155 170 L 150 180 L 145 170 L 135 165 L 145 160 Z" fill="#fbbf24"/>
+    <path d="M 380 180 L 385 190 L 395 195 L 385 200 L 380 210 L 375 200 L 365 195 L 375 190 Z" fill="#fbbf24"/>
+    <path d="M 420 280 L 423 286 L 429 289 L 423 292 L 420 298 L 417 292 L 411 289 L 417 286 Z" fill="#ffffff"/>
+    <path d="M 90 280 L 93 286 L 99 289 L 93 292 L 90 298 L 87 292 L 81 289 L 87 286 Z" fill="#ffffff"/>
+  </g>
+</svg>
+

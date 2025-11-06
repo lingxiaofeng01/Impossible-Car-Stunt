@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage - Main Landing Page -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg</image:loc>
+      <image:title>Impossible Car Stunt 2022 - Play Free Online</image:title>
+      <image:caption>Experience gravity-defying stunts on sky-high tracks</image:caption>
+    </image:image>
+  </url>
+
+  <!-- All Games Page - Game Collection -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/games</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Individual Game Pages -->
+
+  <!-- Impossible Car Stunt 2022 - Featured Game -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/games/impossible-car-stunt-2022</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.impossiblecarstunt.net/impossible-car-stunt.jpeg</image:loc>
+      <image:title>Impossible Car Stunt 2022</image:title>
+      <image:caption>Real impossible tracks car racing in the sky</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Stunt Extreme Car Simulator - New Game -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/games/stunt-extreme-car-simulator</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.impossiblecarstunt.net/stunt-extreme-car-simulator.jpeg</image:loc>
+      <image:title>Stunt Extreme Car Simulator</image:title>
+      <image:caption>Perform impossible stunts with HD cars on extreme tracks</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Mega Ramp Stunt Cars - New Game -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/games/mega-ramp-stunt-cars</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.impossiblecarstunt.net/mega-ramp-stunt-cars.jpeg</image:loc>
+      <image:title>Mega Ramp Stunt Cars</image:title>
+      <image:caption>Drive on tricky tracks and perform impossible stunts on mega ramps</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Crazy Stunts 3D - New Game -->
+  <url>
+    <loc>https://www.impossiblecarstunt.net/games/crazy-stunts-3d</loc>
+    <lastmod>2025-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.impossiblecarstunt.net/crazy-stunts-3d.jpg</image:loc>
+      <image:title>Crazy Stunts 3D</image:title>
+      <image:caption>Conquer extreme tracks and jump from ramps in 3D stunt racing</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
+
